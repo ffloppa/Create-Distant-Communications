@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "create_distant_communications:block/wood_analog_monitor_block_side",
+    "front": "create_distant_communications:block/wood_analog_monitor_block_front",
+    "side": "create_distant_communications:block/wood_analog_monitor_block_side"
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "vertex": "create_distant_communications:analog_interference",
+    "fragment": "create_distant_communications:analog_interference",
+    "samplers": [
+        { "name": "Sampler0" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "ColorModulator", "type": "float", "count": 4, "values": [ 1.0, 1.0, 1.0, 1.0 ] },
+        { "name": "GameTime", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "RainLevel", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "ThunderLevel", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "SignalQuality", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "LightningFlash", "type": "float", "count": 1, "values": [ 0.0 ] }
+    ]
+}

@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=z": { "model": "create_distant_communications:block/wood_analog_signal_processor_block" },
+    "axis=x": { "model": "create_distant_communications:block/wood_analog_signal_processor_block", "y": 90 }
+  }
+}

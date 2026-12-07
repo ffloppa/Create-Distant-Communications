@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DQD",
+    "DID",
+    "DOD"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "Q": { "item": "minecraft:quartz" },
+    "O": { "item": "minecraft:obsidian" },
+    "I": { "item": "create_distant_communications:analog_signal_processor_block" }
+  },
+  "result": { "id": "create_distant_communications:diamond_analog_signal_processor_block", "count": 1 }
+}

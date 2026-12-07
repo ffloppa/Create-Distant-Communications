@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "IWI",
+    "IGI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "W": { "item": "create_distant_communications:wood_analog_monitor_block" }
+  },
+  "result": { "id": "create_distant_communications:analog_monitor_block", "count": 1 }
+}

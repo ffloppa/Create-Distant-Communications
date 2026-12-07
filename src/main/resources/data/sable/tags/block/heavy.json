@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "create_distant_communications:diamond_analog_signal_broadcaster_block",
+    "create_distant_communications:diamond_analog_signal_processor_block",
+    "create_distant_communications:diamond_analog_signal_sender_block",
+    "create_distant_communications:diamond_analog_signal_reciever_block",
+    "create_distant_communications:diamond_analog_camera_block",
+    "create_distant_communications:diamond_analog_monitor_block"
+  ]
+}

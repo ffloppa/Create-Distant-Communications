@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "create_distant_communications:block/wood_analog_camera_block" },
+    "facing=east":  { "model": "create_distant_communications:block/wood_analog_camera_block", "y": 90 },
+    "facing=south": { "model": "create_distant_communications:block/wood_analog_camera_block", "y": 180 },
+    "facing=west":  { "model": "create_distant_communications:block/wood_analog_camera_block", "y": 270 }
+  }
+}

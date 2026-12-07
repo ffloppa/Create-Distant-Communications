@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "create_distant_communications:block/diamond_analog_signal_broadcaster_block"
+  }
+}
